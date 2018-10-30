@@ -4,6 +4,5 @@
 All you need to know about getting *HomoplasyFinder* working smoothly on your computer!
 
 ## Author: Joseph Crispell
-## Licence: GPL-3
-## Requires: R (>= v3.3.3) & Java (>= v10.0.1)
+## Version: 0.0.9999
 
