@@ -9,7 +9,7 @@ library("devtools")
 # Install homoplasyFinder
 install_github("JosephCrispell/homoplasyFinder")
 
-# !OPTIONAL! Install addTextLabels package - alternative to text() function that avoids overlapping labels
+# !OPTIONAL! Install addTextLabels package - avoids overlapping text labels on plot
 install_github("JosephCrispell/addTextLabels")
 ```
 
