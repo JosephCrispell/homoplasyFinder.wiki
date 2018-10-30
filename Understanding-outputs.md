@@ -1,5 +1,6 @@
 ## Understanding the outputs from *HomoplasyFinder*
 
+---
 ### The results table
 *HomoplasyFinder* will generate a file called `consistencyIndexReport_[DATE].txt`, containing the following table:
 
@@ -41,9 +42,11 @@ resultsFile <- paste0(workingDirectory, "consistencyIndexReport_", date, ".txt")
 results <- read.table(resultsFile, header=TRUE, sep="\t", stringsAsFactors=FALSE)
 ```
 
+---
 ### The output FASTA file
 *HomoplasyFinder* will, if requested using the `---createFasta` flag in the command line, or the `createFasta` paramater in the R functions above, create an output FASTA file. The output FASTA file will be almost identical to the input FASTA file provided but any inconsistent sites identified will have been removed.
 
+---
 ### The annotated newick tree file
 *HomoplasyFinder* will, if requested using the `---createAnnotatedTree` flag in the command line, or the `createAnnotatedNewickTree` paramater in the R functions, create an annotated Newick formatted phylogenetic tree file. Each node in the phylogeny contains ":" delimited set of inconsistent positions, if a change was necessary at that node to explain the nucleotides present for a inconsistent position. Otherwise, the annotated tree file will be identical to the input phylogenetic tree file. Use the following command in R to view this tree:
 ```
