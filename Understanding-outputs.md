@@ -25,3 +25,5 @@ The above table provides details for each of the sites in the nucleotide alignme
 3. `CountsACGT` - a ":" delimited set of counts for the number of times each nucleotide (A-Adenine, C-Cytosine, G-Guanine, and T-Thymine) were found at the current position
 
 4. `MinimumNumberChangesOnTree` - the minimum number of nucleotide changes required to occur along the branches of the phylogenetic tree provided to explain the pattern of nucleotides observed at the current position
+
+Importantly, it is possible to retain all consistent positions in the results table using the `---includeConsistent` flag in the command line or the `includeConsistentSitesInReport` parameter for either the `runHomoplasyFinderJarTool()` or `runHomoplasyFinderInJava()` in R.
