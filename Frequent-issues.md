@@ -1,0 +1,1 @@
+Some of the most frequent problems encountered when installing *HomoplasyFinder*
