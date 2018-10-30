@@ -27,3 +27,32 @@ The above table provides details for each of the sites in the nucleotide alignme
 4. `MinimumNumberChangesOnTree` - the minimum number of nucleotide changes required to occur along the branches of the phylogenetic tree provided to explain the pattern of nucleotides observed at the current position
 
 **Importantly**, to retain all consistent positions in the results table use the `---includeConsistent` flag in the command line or the `includeConsistentSitesInReport` parameter in either of the `runHomoplasyFinderJarTool()` or `runHomoplasyFinderInJava()` functions in R.
+
+To read in the results table into R, use the following code:
+```
+# Note the directory where HomoplasyFinder was executed
+workingDirectory <- "/home/josephcrispell/Desktop/"
+
+# Note the date the results table was created by HomoplasyFinder
+date <- "30-10-18" # Format: "%d-%m-%y"
+  
+# Read in the output table
+resultsFile <- paste0(workingDirectory, "consistencyIndexReport_", date, ".txt")
+results <- read.table(resultsFile, header=TRUE, sep="\t", stringsAsFactors=FALSE)
+```
+
+### The output FASTA file
+*HomoplasyFinder* will, if requested using the `---createFasta` flag in the command line, or the `createFasta` paramater in the R functions above, create an output FASTA file. The output FASTA file will be almost identical to the input FASTA file provided but any inconsistent sites identified will have been removed.
+
+### The annotated newick tree file
+*HomoplasyFinder* will, if requested using the `---createAnnotatedTree` flag in the command line, or the `createAnnotatedNewickTree` paramater in the R functions, create an annotated Newick formatted phylogenetic tree file. Each node in the phylogeny contains ":" delimited set of inconsistent positions, if a change was necessary at that node to explain the nucleotides present for a inconsistent position. Otherwise, the annotated tree file will be identical to the input phylogenetic tree file. Use the following command in R to view this tree:
+```
+# Note the FASTA file that was used with HomoplasyFinder
+fastaFile <- "example.fasta"
+
+# Read in the annotated tree file
+tree <- readAnnotatedTree(workingDirectory, date)
+
+# Plot the annotated tree
+plotAnnotatedTree(tree, results[results$Position < 1, "Position"], fastaFile)
+```
