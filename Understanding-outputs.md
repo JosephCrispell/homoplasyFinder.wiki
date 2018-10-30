@@ -1,6 +1,3 @@
-## Understanding the outputs from *HomoplasyFinder*
-
----
 ### The results table
 *HomoplasyFinder* will generate a file called `consistencyIndexReport_[DATE].txt`, containing the following table:
 
