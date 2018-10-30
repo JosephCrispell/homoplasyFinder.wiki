@@ -21,6 +21,8 @@ Some useful help information:
 - http://spartanideas.msu.edu/2015/06/27/the-rjava-nightmare/
 - https://stackoverflow.com/questions/30738974/rjava-load-error-in-rstudio-r-after-upgrading-to-osx-yosemite/31039105#31039105
 
+**If all the above fails**, don't lose hope :-). You don't need `rJava` installed, you can run *HomoplasyFinder* using the `runHomoplasyFinderJarTool()`. `runHomoplasyFinderJarTool()` runs the Java application directly and therefore doesn't require `rJava`.
+
 ### Java heap space error
 If you running *HomoplasyFinder* on a really large dataset and you run into a heap space error like this:
 ```
