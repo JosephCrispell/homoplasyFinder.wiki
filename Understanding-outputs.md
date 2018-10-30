@@ -56,3 +56,5 @@ tree <- readAnnotatedTree(workingDirectory, date)
 # Plot the annotated tree
 plotAnnotatedTree(tree, results[results$Position < 1, "Position"], fastaFile)
 ```
+
+As a standard Newick formatted tree file, the annotated phylogenetic tree produced by *HomoplasyFinder* is compatible with most phylogenetic tree viewing platforms - for example are readily [figtree](http://tree.bio.ed.ac.uk/software/figtree/) and [icytree](https://icytree.org/) able to view the annotated trees.
