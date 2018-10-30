@@ -26,4 +26,4 @@ The above table provides details for each of the sites in the nucleotide alignme
 
 4. `MinimumNumberChangesOnTree` - the minimum number of nucleotide changes required to occur along the branches of the phylogenetic tree provided to explain the pattern of nucleotides observed at the current position
 
-Importantly, it is possible to retain all consistent positions in the results table using the `---includeConsistent` flag in the command line or the `includeConsistentSitesInReport` parameter for either the `runHomoplasyFinderJarTool()` or `runHomoplasyFinderInJava()` in R.
+**Importantly**, to retain all consistent positions in the results table use the `---includeConsistent` flag in the command line or the `includeConsistentSitesInReport` parameter in either of the `runHomoplasyFinderJarTool()` or `runHomoplasyFinderInJava()` functions in R.
