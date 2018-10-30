@@ -23,6 +23,7 @@ Some useful help information:
 
 **If all the above fails**, don't lose hope :-). You don't need `rJava` installed, you can run *HomoplasyFinder* using the `runHomoplasyFinderJarTool()`. `runHomoplasyFinderJarTool()` runs the Java application directly and therefore doesn't require `rJava`.
 
+---
 ### Java heap space error
 If you running *HomoplasyFinder* on a really large dataset and you run into a heap space error like this:
 ```
