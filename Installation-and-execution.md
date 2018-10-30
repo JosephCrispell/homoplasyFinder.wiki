@@ -46,3 +46,19 @@ plotAnnotatedTree(tree, inconsistentPositions, fastaFile)
 java -jar HomoplasyFinder.jar --fasta example.fasta --tree example.tree
 ```
 There are a number of command line options:
+```
+Necessary command line arguments:
+	--fasta [fullPathToFASTAFile]	The input FASTA containing a nucleotide alignment (sequential format)
+	--tree [fullPathToTreeFile]	The input Newick formatted tree file
+
+Optional command line arguments:
+	--verbose		A flag to turn on detailed progress information
+	--createFasta		A flag to create a FASTA file without inconsistent sites
+	--createAnnotatedTree	A flag to create an annotated Newick formatted tree file
+	--includeConsistent	A flag to include information about sites that are consistent (non-homoplasious) in report
+	--multithread		A flag to turn on multithreading
+	--help			A flag to print this information and exit
+```
+
+### *HomoplasyFinder* with a GUI
+For anyone not keen on R or the command line, I've created a graphical user interface (GUI) for *HomoplasyFinder*. Once you've download the version of *HomoplasyFinder* that has the [GUI](https://github.com/JosephCrispell/Java/blob/master/ExecutableJarFiles/HomoplasyFinder-GUI.jar?raw=true), along with the [sequences](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.fasta) and [phylogenetic tree](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.tree). Just double click on the HomoplasyFinder-GUI.jar file and get started!
