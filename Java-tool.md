@@ -1,0 +1,1 @@
+Running *HomoplasyFinder* directly as a Java application.
