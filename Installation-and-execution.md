@@ -62,3 +62,6 @@ Optional command line arguments:
 
 ### *HomoplasyFinder* with a GUI
 For anyone not keen on R or the command line, I've created a graphical user interface (GUI) for *HomoplasyFinder*. Once you've download the version of *HomoplasyFinder* that has the [GUI](https://github.com/JosephCrispell/Java/blob/master/ExecutableJarFiles/HomoplasyFinder-GUI.jar?raw=true), along with the [sequences](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.fasta) and [phylogenetic tree](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.tree). Just double click on the HomoplasyFinder-GUI.jar file and get started!
+
+### Multithreading with *HomoplasyFinder*
+It is possible to multithread with *HomoplasyFinder*. The main task for *HomoplasyFinder* is to calculate the consistency index of each site in the alignment, a task that can easily be done for multiple sites simultaneously. If you're analysing a very large dataset in *HomoplasyFinder* and it is taking a while (more than 30 seconds), you can try running *HomoplasyFinder* using multithreading using the `---multithread` flag in the command line or the `multithread` parameter in the `runHomoplasyFinderInJava()` or `runHomoplasyFinderJarTool()` R functions.
