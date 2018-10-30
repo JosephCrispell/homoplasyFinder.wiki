@@ -1,5 +1,5 @@
-### rJava
-`rJava` is an R package that is used to access *HomoplasyFinder"'s java code. It is quite a temperamental R package. If you have problems getting my package to work try:
+### Can't get rJava to install
+`rJava` is an R package that is used to access *HomoplasyFinder*'s java code. It is quite a temperamental R package. If you have problems getting my package to work try:
 1. Updating your Java jdk to >10.0.1 (http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html)
 2. Delete Java jdk from previous versions
 3. Reconfigure R to use new Java version, by running this in the terminal:
@@ -21,8 +21,8 @@ Some useful help information:
 - http://spartanideas.msu.edu/2015/06/27/the-rjava-nightmare/
 - https://stackoverflow.com/questions/30738974/rjava-load-error-in-rstudio-r-after-upgrading-to-osx-yosemite/31039105#31039105
 
-## Java heap space error
-If you running HomoplasyFinder on a really large dataset and you run into a heap space error like this:
+### Java heap space error
+If you running *HomoplasyFinder* on a really large dataset and you run into a heap space error like this:
 ```
 java.lang.OutOfMemoryError: Java heap space
 ```
