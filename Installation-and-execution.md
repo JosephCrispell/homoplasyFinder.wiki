@@ -13,6 +13,7 @@ install_github("JosephCrispell/homoplasyFinder")
 install_github("JosephCrispell/addTextLabels")
 ```
 
+---
 ### Executing *HomoplasyFinder* in R:
 ```
 # Find the FASTA and tree files attached to package
@@ -39,6 +40,7 @@ tree <- readAnnotatedTree(workingDirectory)
 plotAnnotatedTree(tree, inconsistentPositions, fastaFile)
 ```
 
+---
 ### *HomoplasyFinder* in the command line
 
 *HomoplasyFinder* is a Java application that, while accessible from within R, can easily be executed without R. If you've got Java installed, and you downloaded the [jar tool](https://github.com/JosephCrispell/homoplasyFinder/blob/master/inst/java/HomoplasyFinder.jar?raw=true), example [sequences](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.fasta) and [tree](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.tree), you can run *HomoplasyFinder* with the following commands:
@@ -60,8 +62,10 @@ Optional command line arguments:
 	--help			A flag to print this information and exit
 ```
 
+---
 ### *HomoplasyFinder* with a GUI
 For anyone not keen on R or the command line, I've created a graphical user interface (GUI) for *HomoplasyFinder*. Once you've download the version of *HomoplasyFinder* that has the [GUI](https://github.com/JosephCrispell/Java/blob/master/ExecutableJarFiles/HomoplasyFinder-GUI.jar?raw=true), along with the [sequences](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.fasta) and [phylogenetic tree](https://raw.githubusercontent.com/JosephCrispell/homoplasyFinder/master/inst/extdata/example.tree). Just double click on the HomoplasyFinder-GUI.jar file and get started!
 
+---
 ### Multithreading with *HomoplasyFinder*
 It is possible to multithread with *HomoplasyFinder*. The main task for *HomoplasyFinder* is to calculate the consistency index of each site in the alignment, a task that can easily be done for multiple sites simultaneously. If you're analysing a very large dataset in *HomoplasyFinder* and it is taking a while (more than 30 seconds), you can try running *HomoplasyFinder* using multithreading using the `---multithread` flag in the command line or the `multithread` parameter in the `runHomoplasyFinderInJava()` or `runHomoplasyFinderJarTool()` R functions.
