@@ -9,7 +9,7 @@ TCTCATACATACATACATAC
 >Sequence3
 TCTCATACATACATACATAC
 ```
-The first line is **optional** and it contains the number of sequences and the number of sites stored in the file. The lines that follow contains the name and nucleotides associated with each sequence. Each sequence name must be preceded with "<" and must be unique. The nucleotides can be split across multiple lines.
+The first line is **optional** and it contains the number of sequences and the number of sites stored in the file. The lines that follow contains the name and nucleotides associated with each sequence. Each sequence name must be preceded with ">" and must be unique. The nucleotides can be split across multiple lines.
 
 ---
 ### The Newick phylogenetic tree file
