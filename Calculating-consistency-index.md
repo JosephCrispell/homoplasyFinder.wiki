@@ -46,7 +46,7 @@ A   A       A
           A,T
            |
 ```
-The minimum number of changes that are necessary, based on the phylogeny, is equal to the number of times Rule 2 was true (twice).
+The minimum number of changes that are necessary to explain the pattern of nucleotides at the tips of the phylogeny, is equal to the number of times Rule 2 was true (twice).
 
 For the current site the *Consistency Index* can be calculated using the following formula:
 ```
