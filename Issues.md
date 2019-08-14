@@ -6,7 +6,7 @@ Cannot remove prior installation of package 'Rcpp'
 
 To fix it you need to locate this package folder on your computer, remove the folder, and re-install the package.
 
-You can use .libPaths() to find out where your R packages are installed.
+You can use `.libPaths()` to find out where your R packages are installed.
 
 Ideally you should remove the Rcpp package and any other packages that rely on it (such as ape). Then you can re-install all the packages you deleted by typing:
 install.package("packageName")
