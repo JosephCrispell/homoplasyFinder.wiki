@@ -50,8 +50,13 @@ java -jar HomoplasyFinder.jar --fasta example.fasta --tree example.tree
 There are a number of command line options:
 ```
 Necessary command line arguments:
-	--fasta [fullPathToFASTAFile]	The input FASTA containing a nucleotide alignment (sequential format)
 	--tree [fullPathToTreeFile]	The input Newick formatted tree file
+One of the following:
+	--fasta [fullPathToFASTAFile]	The input FASTA containing a nucleotide alignment (sequential format)
+	--presenceAbsence [fullPathToPresenceAbsenceFile]	The input CSV containing presence/absence matrix: (0=absent, 1=present
+									start,end,isolateA,isolateB,isolateC,...
+									7,53,1,0,1,...
+									1045,1054,1,0,0,...
 
 Optional command line arguments:
 	--verbose		A flag to turn on detailed progress information
@@ -69,3 +74,12 @@ For anyone not keen on R or the command line, I've created a graphical user inte
 ---
 ### Multithreading with *HomoplasyFinder*
 It is possible to multithread with *HomoplasyFinder*. The main task for *HomoplasyFinder* is to calculate the consistency index of each site in the alignment, a task that can easily be done for multiple sites simultaneously. If you're analysing a very large dataset in *HomoplasyFinder* and it is taking a while (more than 30 seconds), you can try running *HomoplasyFinder* using multithreading using the `---multithread` flag in the command line or the `multithread` parameter in the `runHomoplasyFinderInJava()` or `runHomoplasyFinderJarTool()` R functions.
+
+---
+### Checking consistency of INDELs with *HomoplasyFinder*
+It is now possible to calculate the consistency index of INDELs. An input file reporting the presence/absence of each INDEL is required instead of the FASTA nucleotide alignment file. Use the following to get started:
+- In the command use `--presenceAbsence` to specify the full path to the presence/absence CSV formatted file
+- In R you can set the `presenceAbsenceFile` parameter in either the `runHomoplasyFinderInJava()` or `runHomoplasyFinderJarTool()` functions
+- With the GUI, just select a file by pressing the "Find presence/absence file" button.
+
+Drop me a message or create an issue if you have any problems!
