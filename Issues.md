@@ -1,3 +1,16 @@
+### Can't get *homoplasyFinder* package install because of `Rcpp`
+Recently come across a problem with the `Rcpp` package. This package allows `R` and `C` (a different more powerful programming language) to communicate. A recent update to this package means when you're installing `homoplasyFinder` it will try and update `Rcpp`. I was getting the following error:
+```
+Cannot remove prior installation of package 'Rcpp'
+```
+
+To fix it you need to locate this package folder on your computer, remove the folder, and re-install the package.
+
+You can use .libPaths() to find out where your R packages are installed.
+
+Ideally you should remove the Rcpp package and any other packages that rely on it (such as ape). Then you can re-install all the packages you deleted by typing:
+install.package("packageName")
+
 ### Can't get rJava to install
 `rJava` is an R package that is used to access *HomoplasyFinder*'s java code. It is quite a temperamental R package. If you have problems getting my package to work try:
 1. Updating your Java jdk to >10.0.1 (http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html)
