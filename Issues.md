@@ -9,7 +9,9 @@ To fix it you need to locate this package folder on your computer, remove the fo
 You can use `.libPaths()` to find out where your R packages are installed.
 
 Ideally you should remove the Rcpp package and any other packages that rely on it (such as ape). Then you can re-install all the packages you deleted by typing:
+```
 install.package("packageName")
+```
 
 ### Can't get rJava to install
 `rJava` is an R package that is used to access *HomoplasyFinder*'s java code. It is quite a temperamental R package. If you have problems getting my package to work try:
