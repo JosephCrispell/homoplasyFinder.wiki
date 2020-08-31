@@ -45,7 +45,7 @@ results <- read.table(resultsFile, header=TRUE, sep="\t", stringsAsFactors=FALSE
 
 ---
 ### The annotated newick tree file
-*HomoplasyFinder* will, if requested using the `---createAnnotatedTree` flag in the command line, or the `createAnnotatedNewickTree` paramater in the R functions, create an annotated Newick formatted phylogenetic tree file. Each node in the phylogeny contains ":" delimited set of inconsistent positions, if a change was necessary at that node to explain the nucleotides present for a inconsistent position. Otherwise, the annotated tree file will be identical to the input phylogenetic tree file. Use the following command in R to view this tree:
+*HomoplasyFinder* will, if requested using the `---createAnnotatedTree` flag in the command line, or the `createAnnotatedNewickTree` paramater in the R functions, create an annotated Newick formatted phylogenetic tree file. Each node in the phylogeny contains "-" delimited set of inconsistent positions, if a change was necessary at that node to explain the nucleotides present for a inconsistent position. Otherwise, the annotated tree file will be identical to the input phylogenetic tree file. Use the following command in R to view this tree:
 ```
 # Note the FASTA file that was used with HomoplasyFinder
 fastaFile <- "example.fasta"
