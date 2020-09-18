@@ -1,4 +1,5 @@
-<img align="left" src="https://github.com/JosephCrispell/homoplasyFinder/blob/master/HomoplasyFinder-logo.png"><br>
+<img align="left" src="https://github.com/JosephCrispell/homoplasyFinder/blob/master/HomoplasyFinder-logo.png" style="width:auto;height:600px;">
+
 ## Welcome to the *HomoplasyFinder* Wiki!
 All you need to know about getting *HomoplasyFinder* working smoothly on your computer! See the pages to the right :point_right:
 
