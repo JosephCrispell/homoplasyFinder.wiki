@@ -1,7 +1,7 @@
 <img align="left" src="https://github.com/JosephCrispell/homoplasyFinder/blob/master/HomoplasyFinder-logo.png">
 
 ## Welcome to the *HomoplasyFinder* Wiki!
-All you need to know about getting *HomoplasyFinder* working smoothly on your computer! See the pages to the right :point_right:
+Let's get *HomoplasyFinder* working smoothly on your computer! See the pages to the right :point_right:
 
 ## Citation
 Crispell, J., Balaz, D., & Gordon, S. V. (2019). HomoplasyFinder: a simple tool to identify homoplasies on a phylogeny. Microbial Genomics. [https://doi.org/10.1099/mgen.0.000245](https://doi.org/10.1099/mgen.0.000245)
