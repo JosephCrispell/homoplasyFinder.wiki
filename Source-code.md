@@ -1,1 +1,0 @@
-You can find the Java source code for `homoplasyFinder` [here](https://github.com/JosephCrispell/Java/tree/master/HomoplasyFinder/src/homoplasyFinder).
