@@ -10,6 +10,5 @@
 ---
 [Issues](https://github.com/JosephCrispell/homoplasyFinder/wiki/Issues)
 ---
----
 [Source code](https://github.com/JosephCrispell/homoplasyFinder/wiki/Source-code)
 ---
