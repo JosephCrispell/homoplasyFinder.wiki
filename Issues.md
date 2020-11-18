@@ -13,6 +13,7 @@ Ideally you should remove the Rcpp package and any other packages that rely on i
 install.package("packageName")
 ```
 
+---
 ### Can't get rJava to install
 `rJava` is an R package that is used to access *HomoplasyFinder*'s java code. It is quite a temperamental R package. If you have problems getting my package to work try:
 1. Updating your Java jdk to >10.0.1 (http://www.oracle.com/technetwork/java/javase/downloads/jdk10-downloads-4416644.html)
@@ -52,3 +53,8 @@ to change it to 4GB. If you're in R, you'll need to restart your session and add
 ```
 options(java.parameters = "-Xmx4000m")
 ```
+
+---
+### Handling polytomies
+Polytomies in a phylogeny are where an internal node in a phylogeny has more than two sub-nodes. `HomoplasyFinder` is designed to run with a fully resolved bifurcating phylogentic trees, where all internal nodes have two sub-nodes. If polytomies are present in the phylogeny, the following diagram illustrates how `HomoplasyFinder` handles them:
+![polytomies](https://user-images.githubusercontent.com/17436210/99453633-2535b800-291d-11eb-8979-1173f697ddd8.png)
